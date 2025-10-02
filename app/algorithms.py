@@ -18,12 +18,13 @@ FIXED_NUMS = [0, 1]
 def second_algorithm(n):
     if n <= 0:
         return []
+    elif n == 1:
+        return [0]
+    else:
+        while len(FIXED_NUMS) < n:
+            FIXED_NUMS.append(FIXED_NUMS[-1] + FIXED_NUMS[-2])
     
-    while len(FIXED_NUMS) < n:
-        FIXED_NUMS.append(FIXED_NUMS[-1] + FIXED_NUMS[-2])
-    
-    return FIXED_NUMS[:n]
-
+        return FIXED_NUMS[:n]
 
 
 if __name__ == "__main__":
@@ -32,5 +33,5 @@ if __name__ == "__main__":
     # new_nums = first_algorithm(nums)
     # print("new_nums =", new_nums)
 
-    nums = second_algorithm(10)
-    print(nums)
+    # nums = second_algorithm(8)
+    # print(nums)
