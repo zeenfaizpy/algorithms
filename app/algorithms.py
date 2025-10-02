@@ -35,3 +35,4 @@ if __name__ == "__main__":
 
     # nums = second_algorithm(8)
     # print(nums)
+    pass
