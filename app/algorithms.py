@@ -1,6 +1,13 @@
 
 
-def first_algorithm(nums):
+def first_algorithm(nums: list[int | float]):
+    """
+    Sorts a list of numbers (integers or floats).
+    Args:
+        nums (list[int | float]): A list of numbers to be sorted.
+    Returns:
+        list[int | float]: A new list containing the sorted elements in ascending order.
+    """
     n = len(nums)
     for i in range(n-1):
         swap = False
@@ -13,7 +20,14 @@ def first_algorithm(nums):
     return nums
 
 
-def second_algorithm(n):
+def second_algorithm(n: int):
+    """
+    Generates the first n terms of sequence.
+    Args:
+        n (int): The number of terms
+    Returns:
+        list[int]: A list contains a sequence of numbers
+    """
     FIXED_NUMS = [0, 1]
     if n <= 0:
         return []
