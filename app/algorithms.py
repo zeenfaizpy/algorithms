@@ -2,7 +2,7 @@
 
 def first_algorithm(nums):
     n = len(nums)
-    for i in range(n):
+    for i in range(n-1):
         swapped = False
         for j in range(0, n - i - 1):
             if nums[j] > nums[j + 1]:
@@ -13,9 +13,8 @@ def first_algorithm(nums):
     return nums
 
 
-FIXED_NUMS = [0, 1]
-
 def second_algorithm(n):
+    FIXED_NUMS = [0, 1]
     if n <= 0:
         return []
     elif n == 1:
@@ -28,11 +27,10 @@ def second_algorithm(n):
 
 
 if __name__ == "__main__":
-    # nums = [64, 34, 25, 12, 22, 11, 90]
+    # nums = [100, 87, 12, 1, 12, 4, 10, 200, 300, 187]
     # print("nums = ", nums)
     # new_nums = first_algorithm(nums)
     # print("new_nums =", new_nums)
 
     # nums = second_algorithm(8)
     # print(nums)
-    pass
