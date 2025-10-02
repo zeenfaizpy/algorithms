@@ -13,9 +13,24 @@ def first_algorithm(nums):
     return nums
 
 
+FIXED_NUMS = [0, 1]
+
+def second_algorithm(n):
+    if n <= 0:
+        return []
+    
+    while len(FIXED_NUMS) < n:
+        FIXED_NUMS.append(FIXED_NUMS[-1] + FIXED_NUMS[-2])
+    
+    return FIXED_NUMS[:n]
+
+
 
 if __name__ == "__main__":
-    nums = [64, 34, 25, 12, 22, 11, 90]
-    print("nums = ", nums)
-    new_nums = first_algorithm(nums)
-    print("new_nums =", new_nums)
+    # nums = [64, 34, 25, 12, 22, 11, 90]
+    # print("nums = ", nums)
+    # new_nums = first_algorithm(nums)
+    # print("new_nums =", new_nums)
+
+    nums = second_algorithm(10)
+    print(nums)
