@@ -1,5 +1,7 @@
 # Algorithms Backend
 
+This repo contains two algorithms implementation under app/algorithms.py
+
 
 ### Prerequisites
 

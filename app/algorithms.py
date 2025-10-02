@@ -3,12 +3,12 @@
 def first_algorithm(nums):
     n = len(nums)
     for i in range(n-1):
-        swapped = False
+        swap = False
         for j in range(0, n - i - 1):
             if nums[j] > nums[j + 1]:
                 nums[j], nums[j + 1] = nums[j + 1], nums[j]
-                swapped = True
-        if not swapped:
+                swap = True
+        if not swap:
             break
     return nums
 
@@ -34,3 +34,4 @@ if __name__ == "__main__":
 
     # nums = second_algorithm(8)
     # print(nums)
+    pass

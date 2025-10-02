@@ -12,6 +12,9 @@ class TestFirstAlgorithm(unittest.TestCase):
 
     def test_multiple_nums(self):
         self.assertEqual(first_algorithm([3, 1, 4, 1, 5, 9]), [1, 1, 3, 4, 5, 9])
+    
+    def test_multiple_another_nums(self):
+        self.assertEqual(first_algorithm([7, 3, 9, 11, 12]), [3, 7, 9, 11, 12])
 
 
 class TestSecondAlgorithm(unittest.TestCase):
