@@ -1,4 +1,19 @@
+# Algorithms Backend
 
+
+### Prerequisites
+
+1. [UV](https://docs.astral.sh/uv/) 
+2. Python
+
+### Setup
+
+```bash
+git clone https://github.com/zeenfaizpy/algorithms-backend
+cd algorithms-backend
+uv sync
+uv run fastapi dev
+```
 
 ### Run App:
 
